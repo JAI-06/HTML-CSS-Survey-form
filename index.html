@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer Feedback Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Customer Feedback Form</h2>
+
+    <form>
+
+        <!-- Name -->
+        <label>Name <span class="required">*</span></label>
+        <div class="name-group">
+            <input type="text" placeholder="First">
+            <input type="text" placeholder="Last">
+        </div>
+
+        <!-- Email -->
+        <label>Email <span class="required">*</span></label>
+        <input type="email" placeholder="Enter your email" class="full-input">
+
+        <!-- Experience rating -->
+        <label>Your Experience <span class="required">*</span></label>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <p>Overall, how would you rate your experience with us?</p>
+
+        <h3>How satisfied are you with <span class="required">*</span></h3>
+
+        <!-- Satisfaction Table -->
+        <table>
+            <tr>
+                <th></th>
+                <th>Very Unsatisfied</th>
+                <th>Unsatisfied</th>
+                <th>Neutral</th>
+                <th>Satisfied</th>
+                <th>Very Satisfied</th>
+            </tr>
+
+            <tr>
+                <td>Purchase</td>
+                <td><input type="radio" name="purchase"></td>
+                <td><input type="radio" name="purchase"></td>
+                <td><input type="radio" name="purchase"></td>
+                <td><input type="radio" name="purchase"></td>
+                <td><input type="radio" name="purchase"></td>
+            </tr>
+
+            <tr>
+                <td>Service</td>
+                <td><input type="radio" name="service"></td>
+                <td><input type="radio" name="service"></td>
+                <td><input type="radio" name="service"></td>
+                <td><input type="radio" name="service"></td>
+                <td><input type="radio" name="service"></td>
+            </tr>
+
+            <tr>
+                <td>Company Overall</td>
+                <td><input type="radio" name="overall"></td>
+                <td><input type="radio" name="overall"></td>
+                <td><input type="radio" name="overall"></td>
+                <td><input type="radio" name="overall"></td>
+                <td><input type="radio" name="overall"></td>
+            </tr>
+        </table>
+
+        <h3>How likely are you to <span class="required">*</span></h3>
+
+        <table>
+            <tr>
+                <th></th>
+                <th>Very Unlikely</th>
+                <th>Unlikely</th>
+                <th>Neutral</th>
+                <th>Likely</th>
+                <th>Very Likely</th>
+            </tr>
+
+            <tr>
+                <td>Buy from us again</td>
+                <td><input type="radio" name="buy"></td>
+                <td><input type="radio" name="buy"></td>
+                <td><input type="radio" name="buy"></td>
+                <td><input type="radio" name="buy"></td>
+                <td><input type="radio" name="buy"></td>
+            </tr>
+
+            <tr>
+                <td>Recommend our product</td>
+                <td><input type="radio" name="recommend-product"></td>
+                <td><input type="radio" name="recommend-product"></td>
+                <td><input type="radio" name="recommend-product"></td>
+                <td><input type="radio" name="recommend-product"></td>
+                <td><input type="radio" name="recommend-product"></td>
+            </tr>
+
+            <tr>
+                <td>Recommend our company</td>
+                <td><input type="radio" name="recommend-company"></td>
+                <td><input type="radio" name="recommend-company"></td>
+                <td><input type="radio" name="recommend-company"></td>
+                <td><input type="radio" name="recommend-company"></td>
+                <td><input type="radio" name="recommend-company"></td>
+            </tr>
+        </table>
+
+        <label>Additional comments or suggestions</label>
+        <textarea></textarea>
+
+        <button type="submit" class="btn">Submit</button>
+
+    </form>
+</div>
+
+</body>
+</html>
